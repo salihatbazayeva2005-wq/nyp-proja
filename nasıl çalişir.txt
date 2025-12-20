@@ -1,0 +1,5 @@
+# Her modülün demo'su
+python -m app.modules.channel.demo
+python -m app.modules.video.demo
+python -m app.modules.interaction.demo
+python -m app.modules.revenue.demo
